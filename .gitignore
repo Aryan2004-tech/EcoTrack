@@ -1,0 +1,21 @@
+# Flutter and Dart generated files
+.dart_tool/
+.packages
+.pub/
+build/
+
+# IDE files
+.idea/
+.vscode/
+
+# Android generated files
+android/.gradle/
+android/local.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
