@@ -1,11 +1,11 @@
 {
-    "name": "carbon_app",
-    "short_name": "carbon_app",
+    "name": "EcoTrack – Carbon Footprint Tracker",
+    "short_name": "EcoTrack – Carbon Footprint Tracker",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Track your carbon footprint with analytics, goals and PDF reports.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
